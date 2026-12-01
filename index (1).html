@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shrutika Sharma Portfolio</title>
+<meta name="description" content="Shrutika Sharma: B2B marketing for tech start-ups. LinkedIn content and design, Webflow, SEO and Google Ads, measured in Excel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE quiet, confident, editorial: the work speaks
+   IDEA a printed marketing folio: white pages, burgundy ink, every piece mounted on the same blush card
+   PICTURE her LinkedIn carousel fanned on the cover; uniform tiles below
+   COLOUR white, deep burgundy #5C1A33, one blush tint #F4EBEE; night: deep wine
+   TYPE Instrument Serif display + Inter text
+   LAYOUT cover: intro, niche and numbers left, slide fan right; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140d10);--tint:light-dark(#faf5f6,#1c1317);--blush:light-dark(#f4ebee,#2a1c22);--ink:light-dark(#1e1418,#f3ebee);--soft:light-dark(#6e5f65,#bfaeb5);--bur:light-dark(#5c1a33,#e7a9bc);--line:light-dark(#ecdfe3,#3a2a31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--bur);text-underline-offset:3px}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.05;margin:0;color:var(--bur)}
+h3{font:600 15px/1.3 Inter,sans-serif;margin:0;color:var(--ink)}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.tint{background:var(--tint)}
+.wrap{max-width:1140px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav b{font:400 24px "Instrument Serif",serif;color:var(--bur)}
+nav div{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{text-decoration:none;color:var(--soft);font-size:14px;font-weight:500;padding:10px 0}
+nav a:hover{color:var(--bur)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
+.hi{font:italic 400 clamp(22px,2.4vw,28px) "Instrument Serif",serif;color:var(--soft);margin:0 0 8px}
+.cover h1{font-size:clamp(42px,6vw,72px)}
+.lede{font-size:clamp(17px,1.7vw,19px);max-width:31em;margin:22px 0 0;color:var(--soft)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:34px;border-top:1px solid var(--line)}
+.figs div{padding:16px 14px 0 0}
+.figs div+div{padding-left:14px;border-left:1px solid var(--line)}
+.figs b{display:block;font:400 clamp(32px,3.6vw,44px)/1 "Instrument Serif",serif;color:var(--bur);white-space:nowrap}
+.figs span{font-size:13px;color:var(--soft);display:block;margin-top:6px}
+.avail{margin:28px 0 0;font-size:14px;color:var(--soft)}
+.fan{position:relative;height:clamp(340px,38vw,470px)}
+.fan img{position:absolute;width:47%;border-radius:10px;box-shadow:0 18px 40px rgba(60,15,30,.22);transition:transform .5s}
+.fan img:nth-child(1){left:3%;top:12%;transform:rotate(-6deg)}
+.fan img:nth-child(2){left:26%;top:2%;z-index:2}
+.fan img:nth-child(3){left:50%;top:12%;transform:rotate(6deg)}
+.fan:hover img:nth-child(1){transform:rotate(-9deg) translateX(-10px)}
+.fan:hover img:nth-child(3){transform:rotate(9deg) translateX(10px)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:56px}
+.about h2,.head h2{font-size:clamp(36px,4.4vw,56px)}
+.about p{margin:0 0 14px;font-size:17px;max-width:62ch}
+.look{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.look b{color:var(--bur);font-weight:600}
+.head{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between;margin-bottom:36px}
+.meta{color:var(--soft);font-size:14px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:start}
+.one{font:400 clamp(24px,2.5vw,30px)/1.2 "Instrument Serif",serif;margin:0 0 20px;color:var(--ink)}
+.case ul{margin:0;padding:0;list-style:none}
+.case li{padding:12px 0;border-top:1px solid var(--line)}
+.case li:last-child{border-bottom:1px solid var(--line)}
+.cred{font-size:13px;color:var(--soft);margin:18px 0 0}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:22px}
+.res div{padding-right:12px}
+.res div+div{padding-left:14px;border-left:1px solid var(--line)}
+.res b{display:block;font:400 clamp(30px,3.2vw,40px)/1 "Instrument Serif",serif;color:var(--bur);white-space:nowrap}
+.res span{display:block;font-size:13px;color:var(--soft);margin-top:6px}
+.pic{margin:0}
+.pic img,.grid img{border-radius:12px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sub{margin:56px 0 16px}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid figure{margin:0}
+.portrait img{aspect-ratio:4/5}
+.grid figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.skills div{padding:18px 18px 0 0}
+.skills div+div{padding-left:18px;border-left:1px solid var(--line)}
+.skills p{margin:8px 0 0;color:var(--soft);font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:end}
+footer h2{font-size:clamp(36px,4.4vw,56px)}
+footer p{margin:6px 0 0}
+@media(max-width:900px){.cover .wrap,.case,.about,footer .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.skills div:nth-child(3){border-left:0;padding-left:0}.fan{height:clamp(300px,70vw,440px)}}
+@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(3){border-left:0;padding-left:0}.g3,.g2{grid-template-columns:minmax(0,1fr)}.res{grid-template-columns:minmax(0,1fr)}.res div+div{border-left:0;padding-left:0;margin-top:12px}.skills{grid-template-columns:minmax(0,1fr)}.skills div+div{border-left:0;padding-left:0}.fan img{width:56%}}
+@media(prefers-reduced-motion:reduce){.fan img{transition:none}}
+.tile{display:block;position:relative;text-decoration:none;border-radius:12px}
+.tile .go{position:absolute;top:10px;right:10px;font-size:12px;font-weight:600;color:var(--bur);background:var(--bg);padding:4px 10px;border-radius:999px;opacity:0;transition:opacity .2s}
+.tile:hover .go,.tile:focus-visible .go{opacity:1}
+.tile img{transition:transform .3s}
+.tile:hover img{transform:translateY(-3px)}
+.tile:focus-visible{outline:2px solid var(--bur);outline-offset:3px}
+.hl{color:inherit;text-decoration:none}.hl:hover{text-decoration:underline;text-decoration-thickness:1px}
+.more{margin:22px 0 0;font-size:14px;color:var(--soft)}.more b{color:var(--ink);font-weight:600}
+@media(hover:none){.tile .go{opacity:1}}
+</style>
+</head>
+<body>
+<nav><b>Shrutika Sharma</b><div><a href="#about">About</a><a href="#volatile">Volatile</a><a href="#nyala">NYALA</a><a href="#boremore">Bore Me More</a><a href="#data">Data</a><a href="#contact">Contact</a></div></nav>
+<header class="band tint cover"><div class="wrap">
+<div>
+<p class="hi">Hi, I'm Shrutika.</p>
+<h1>I make complex B2B tech easy to understand and easy to buy.</h1>
+<p class="lede">LinkedIn content and design, Webflow websites, SEO and Google Ads for B2B tech start-ups, measured in Excel.</p>
+<div class="figs"><div><b>+40%</b><span>LinkedIn followers, Volatile</span></div><div><b>+20%</b><span>inbound leads, Volatile</span></div><div><b>+35%</b><span>founder's LinkedIn, NYALA</span></div><div><b>−20%</b><span>cost per click, NYALA</span></div></div>
+<p class="avail">MSc International Management (Marketing &amp; Entrepreneurship), OVGU Magdeburg · Available up to 20 h/week · Can start within 2 weeks</p>
+</div>
+<div class="fan"><img src="img/raw_slide1.jpg" alt="LinkedIn carousel slide I designed"><img src="img/raw_slide2.jpg" alt="LinkedIn carousel slide I designed"><img src="img/raw_slide4.jpg" alt="LinkedIn carousel slide I designed"></div>
+</div></header>
+<main>
+<section class="band" id="about"><div class="wrap about">
+<h2>About me</h2>
+<div>
+<p>I grew up in India and did my Bachelor of Business Administration in Mumbai, specialising in marketing and graduating with a 1.7 (German scale). In 2023 I moved to Germany for my MSc in International Management (Marketing and Entrepreneurship) at OVGU Magdeburg. Since then I've worked with start-ups in energy and fintech, where I found what I enjoy most: taking a complicated product, making it simple enough that people actually get it, and checking in Excel whether it worked.</p>
+<p>When I saw a gap for international students in Magdeburg, and an opportunity to create impact, I started BORE ME MORE, a student events brand, from scratch.</p>
+<p class="look"><b>Looking for:</b> a marketing role in a B2B tech team. Available up to 20 hours a week, and I can start within 2 weeks.</p>
+</div></div></section>
+<section class="band tint" id="volatile"><div class="wrap">
+<div class="head"><h2><a class="hl" href="https://www.volatile.de" target="_blank" rel="noopener">Volatile ↗</a></h2><span class="meta">Marketing &amp; Sales Werkstudent · 2025 – 2026</span></div>
+<div class="case"><div><p class="one">Made power-market forecasts easy to grasp on LinkedIn and the web.</p><ul><li>Built the new website in one month: structure, pages and CMS in Webflow. The founders have since updated it</li><li>Designed the LinkedIn look in Canva: carousels, product frames and the E-world 2026 campaign</li><li>Steered the content plan with an Excel engagement analysis</li></ul><p class="cred">Design and website build by me · copy with the founders · some charts by the data team · website since updated by the founders</p></div>
+<div><div class="res"><div><b>+40%</b><span>organic LinkedIn followers</span></div><div><b>+20%</b><span>inbound leads</span></div><div><b>91</b><span>reactions on the top post</span></div></div><figure class="pic"><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/eworld.jpg" alt="E-world 2026 key visual"><span class="go">View ↗</span></a></figure></div></div>
+<h3 class="sub">Website: built by me in Webflow, since updated by the founders</h3><div class="grid g2"><figure><a class="tile" href="https://www.volatile.de" target="_blank" rel="noopener"><img src="img/web_hero.jpg" alt="Homepage, built in Webflow" loading="lazy"><span class="go">View ↗</span></a><figcaption>Homepage, built in Webflow</figcaption></figure><figure><a class="tile" href="https://www.volatile.de" target="_blank" rel="noopener"><img src="img/web_intraday.jpg" alt="Use-case section" loading="lazy"><span class="go">View ↗</span></a><figcaption>Use-case section</figcaption></figure></div><h3 class="sub">LinkedIn designs</h3><div class="grid g4"><figure><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/slide1.jpg" alt="Carousel: the forecast bands" loading="lazy"><span class="go">View ↗</span></a><figcaption>Carousel: the forecast bands</figcaption></figure><figure><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/slide2.jpg" alt="Carousel: why it matters" loading="lazy"><span class="go">View ↗</span></a><figcaption>Carousel: why it matters</figcaption></figure><figure><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/slide3.jpg" alt="Carousel: the trader's problem" loading="lazy"><span class="go">View ↗</span></a><figcaption>Carousel: the trader's problem</figcaption></figure><figure><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/slide4.jpg" alt="Carousel: the promise" loading="lazy"><span class="go">View ↗</span></a><figcaption>Carousel: the promise</figcaption></figure><figure><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/launch.jpg" alt="E-world launch graphic" loading="lazy"><span class="go">View ↗</span></a><figcaption>E-world launch graphic</figcaption></figure><figure><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/price.jpg" alt="Product-screenshot frame" loading="lazy"><span class="go">View ↗</span></a><figcaption>Product-screenshot frame</figcaption></figure><figure><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/fund.jpg" alt="Feature post" loading="lazy"><span class="go">View ↗</span></a><figcaption>Feature post</figcaption></figure><figure><a class="tile" href="https://www.linkedin.com/company/volatile-energy/" target="_blank" rel="noopener"><img src="img/update.jpg" alt="Top post: 91 reactions" loading="lazy"><span class="go">View ↗</span></a><figcaption>Top post: 91 reactions</figcaption></figure></div></div></section>
+<section class="band" id="nyala"><div class="wrap">
+<div class="head"><h2><a class="hl" href="https://www.nyala.de/en/insights" target="_blank" rel="noopener">NYALA ↗</a></h2><span class="meta">Digital Marketing Werkstudent · 2024 – 2025</span></div>
+<div class="case"><div><p class="one">Turned client wins and EU regulation into SEO-driven blogs and LinkedIn content.</p><ul><li>Wrote and designed 8+ SEO-driven blogs and client success stories, published on NYALA's website</li><li>Found in Excel that carousels beat our average engagement, shifted the plan and earned publishing on my own</li><li>Optimised Google Ads weekly: new keywords, broad match via Keyword Planner</li></ul><p class="cred">Core content admin · reviewed by the team · some visuals with NYALA's designer</p></div>
+<div><div class="res"><div><b>+35%</b><span>founder's LinkedIn followers</span></div><div><b>+25%</b><span>target-audience engagement</span></div><div><b>−20%</b><span>cost per click</span></div></div><figure class="pic"><a class="tile" href="https://www.nyala.de/en/insights/investing-in-famous-football-clubs" target="_blank" rel="noopener"><img src="img/ny_rapid.jpg" alt="SK Rapid success story header"><span class="go">View ↗</span></a></figure></div></div>
+<h3 class="sub">SEO-driven blogs I wrote and designed, live on nyala.de</h3><div class="grid g3"><figure><a class="tile" href="https://www.nyala.de/en/insights/nyalaandconda" target="_blank" rel="noopener"><img src="img/ny_conda.jpg" alt="NYALA &amp; CONDA partner story" loading="lazy"><span class="go">View ↗</span></a><figcaption>NYALA &amp; CONDA partner story</figcaption></figure><figure><a class="tile" href="https://www.nyala.de/en/insights/when-to-go-ewpg-and-when-not" target="_blank" rel="noopener"><img src="img/ny_timeless.jpg" alt="eWpG explainer with Timeless" loading="lazy"><span class="go">View ↗</span></a><figcaption>eWpG explainer with Timeless</figcaption></figure><figure><a class="tile" href="https://www.nyala.de/en/insights/tokenization-tokenization-why-not-all-models-are-created-equal" target="_blank" rel="noopener"><img src="img/ny_token.jpg" alt="Tokenization ≠ Tokenization" loading="lazy"><span class="go">View ↗</span></a><figcaption>Tokenization ≠ Tokenization</figcaption></figure><figure><a class="tile" href="https://www.nyala.de/en/insights/fractional-ownership" target="_blank" rel="noopener"><img src="img/ny_fractional.jpg" alt="DeFi and fractional ownership" loading="lazy"><span class="go">View ↗</span></a><figcaption>DeFi and fractional ownership</figcaption></figure><figure><a class="tile" href="https://www.nyala.de/en/insights/the-savings-and-investment-union-siu" target="_blank" rel="noopener"><img src="img/ny_siu.jpg" alt="Savings and Investment Union" loading="lazy"><span class="go">View ↗</span></a><figcaption>Savings and Investment Union</figcaption></figure><figure><a class="tile" href="https://www.nyala.de/en/insights/robinhood-enters-the-tokenization-arena-in-europe-a-historic-launch" target="_blank" rel="noopener"><img src="img/ny_robinhood.jpg" alt="Robinhood and tokenization" loading="lazy"><span class="go">View ↗</span></a><figcaption>Robinhood and tokenization</figcaption></figure></div><p class="more"><b>More blogs I wrote:</b> <a href="https://www.nyala.de/en/insights/why-is-the-listing-act-package-a-key-changer" target="_blank" rel="noopener">EU Listing Act</a> · <a href="https://www.nyala.de/en/insights/ewpg-is-the-gold-standard-for-tokenized-securities" target="_blank" rel="noopener">eWpG, the gold standard</a> · <a href="https://www.nyala.de/en/insights/impactful-fintech-ecosystem-you-want-to-be-a-part-of" target="_blank" rel="noopener">FIBE Berlin</a> · <a href="https://www.nyala.de/en/insights/introducing-nyalas-own-dpo-invest-in-digital-public-offering" target="_blank" rel="noopener">NYALA's Digital Public Offering</a></p></div></section>
+<section class="band tint" id="boremore"><div class="wrap">
+<div class="head"><h2><a class="hl" href="https://www.instagram.com/borememore.co" target="_blank" rel="noopener">BORE ME MORE ↗</a></h2><span class="meta">Initiator &amp; organiser · student events · 2024</span></div>
+<div class="case"><div><p class="one">A student events brand built from zero, with no budget.</p><ul><li>Designed the logo, tickets and posters; shot and edited every reel and story</li><li>Ran a "coming soon" teaser campaign, asking people across Magdeburg to pose for us</li><li>Pitched a club and got the venue rent-free</li></ul><p class="cred">All mine</p></div>
+<div><div class="res"><div><b>23k</b><span>reel views from a 63-follower account</span></div><div><b>50+</b><span>guests at the first event</span></div><div><b>Rent-free</b><span>venue through a partnership</span></div></div><figure class="pic"><a class="tile" href="https://www.instagram.com/borememore.co" target="_blank" rel="noopener"><img src="img/bmm_logo.jpg" alt="BORE ME MORE logo"><span class="go">View ↗</span></a></figure></div></div>
+<h3 class="sub">Reels I shot and edited, with their Instagram views</h3><div class="grid g3 portrait"><figure><a class="tile" href="https://www.instagram.com/borememore.co" target="_blank" rel="noopener"><img src="img/bmm_23k.jpg" alt="Mood reel: 23k views" loading="lazy"><span class="go">View ↗</span></a><figcaption>Mood reel: 23k views</figcaption></figure><figure><a class="tile" href="https://www.instagram.com/borememore.co" target="_blank" rel="noopener"><img src="img/bmm_teaser1.jpg" alt=""Coming soon" teaser: 4.4k views" loading="lazy"><span class="go">View ↗</span></a><figcaption>"Coming soon" teaser: 4.4k views</figcaption></figure><figure><a class="tile" href="https://www.instagram.com/borememore.co" target="_blank" rel="noopener"><img src="img/bmm_teaser2.jpg" alt="Teaser: 3.8k views" loading="lazy"><span class="go">View ↗</span></a><figcaption>Teaser: 3.8k views</figcaption></figure><figure><a class="tile" href="https://www.instagram.com/borememore.co" target="_blank" rel="noopener"><img src="img/bmm_after.jpg" alt="After-movie: 3.2k views" loading="lazy"><span class="go">View ↗</span></a><figcaption>After-movie: 3.2k views</figcaption></figure><figure><a class="tile" href="https://www.instagram.com/borememore.co" target="_blank" rel="noopener"><img src="img/bmm_poster.jpg" alt="Event poster I designed" loading="lazy"><span class="go">View ↗</span></a><figcaption>Event poster I designed</figcaption></figure><figure><a class="tile" href="https://www.instagram.com/borememore.co" target="_blank" rel="noopener"><img src="img/bmm_book.jpg" alt="Mood shoot for the launch" loading="lazy"><span class="go">View ↗</span></a><figcaption>Mood shoot for the launch</figcaption></figure></div></div></section>
+<section class="band" id="data"><div class="wrap">
+<div class="head"><h2><a class="hl" href="https://github.com/shrutikasharma02/Credit-Card-Fraud-Detection-using-Random-Forest" target="_blank" rel="noopener">Credit card fraud detection ↗</a></h2><span class="meta">Machine learning project · OVGU Magdeburg · 2024</span></div>
+<div class="case"><div><p class="one">Trained a Random Forest in Python to catch fraud in 284,807 real card transactions, where only 0.17% are fraud.</p><ul><li>Compared Random Forest, Gradient Boosting, SVM, Logistic Regression and Decision Tree</li><li>Tested undersampling, oversampling and SMOTE for the extreme class imbalance</li><li>Measured precision and recall, because accuracy misleads at 0.17% fraud</li></ul><p class="cred"><a href="https://github.com/shrutikasharma02/Credit-Card-Fraud-Detection-using-Random-Forest">Code and notebooks on GitHub</a> · Python, scikit-learn, imbalanced-learn</p></div>
+<div><div class="res"><div><b>0.97</b><span>precision on unseen test data</span></div><div><b>0.77</b><span>recall: 3 in 4 frauds caught</span></div><div><b>0.86</b><span>F1-score</span></div></div><figure class="pic"><a class="tile" href="https://github.com/shrutikasharma02/Credit-Card-Fraud-Detection-using-Random-Forest" target="_blank" rel="noopener"><img src="img/rf_results.jpg" alt="Chart: Random Forest precision 0.98, recall 0.78, F1 0.87 vs Gradient Boosting and SVM"><span class="go">View ↗</span></a></figure></div></div>
+</div></section>
+
+<section class="band tint" id="skills"><div class="wrap">
+<div class="head"><h2>Skills and tools</h2><span class="meta">English fluent · Hindi native · German B1, improving</span></div>
+<div class="skills">
+<div><h3>Marketing</h3><p>B2B content, LinkedIn campaigns, SEO, Google Ads, lead generation, positioning and messaging, event assets</p></div>
+<div><h3>Design and web</h3><p>Canva, Photoshop, CapCut, ElevenLabs, Leonardo AI, Webflow (CMS), WordPress</p></div>
+<div><h3>Data</h3><p>Excel (Solver, correlation analysis), SQL, Python, R, Google Trends, Mangools</p></div>
+<div><h3>Workflow</h3><p>HubSpot, Apollo, LinkedIn Sales Navigator, Asana, Notion, Jira</p></div>
+</div></div></section>
+</main>
+<footer class="band" id="contact"><div class="wrap">
+<div><h2>Open to marketing roles in Germany</h2><p style="margin-top:14px;max-width:34em;color:var(--soft)">Available up to 20 hours a week, and I can start within 2 weeks. English fluent, German B1 and improving. Happy to share my CV, references and the analytics behind these results.</p></div>
+<div><p><a href="mailto:sharmashrutika2001@gmail.com">sharmashrutika2001@gmail.com</a></p><p><a href="https://linkedin.com/in/shrutika-s-96b555209">linkedin.com/in/shrutika-s-96b555209</a></p><p style="color:var(--soft)">Magdeburg, Germany</p></div>
+</div></footer>
+</body>
+</html>
